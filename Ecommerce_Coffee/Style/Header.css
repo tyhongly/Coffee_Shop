@@ -1,0 +1,37 @@
+header{
+    background-color: rgb(80, 36, 36);
+    border-bottom: 1px solid white;
+    position:sticky;
+    top:0;
+    z-index: 1000;
+}
+.nav-link:hover{
+    color: rgb(165, 116, 26) !important;
+    transition: .4s all;
+
+}
+.bi-cart2:hover{
+    background: rgb(153, 15, 15);    
+    transition: .4s all;
+}
+#Inputsearch{
+    background: rgb(153, 15, 15);    
+
+}
+.offcanvas{
+    background-color: rgb(153, 15, 15) !important;
+}
+.nav-item{
+            transition: all .4s ease-in-out;
+        }
+        .nav-item:hover{
+            background-color: rgba(0, 0, 252, 0.432);
+            padding-left: 15px;
+            transition: all .4s ease-in-out;
+        }
+        /* tablet */
+        @media screen and (min-width:577px) and (max-width:992px){
+            .offcanvas{
+                width: 50% !important;
+            }
+}
